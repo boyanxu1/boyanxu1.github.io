@@ -33,6 +33,7 @@ My research connects natural language, structured data, and causal reasoning:
 I welcome collaboration with motivated students and industry partners on Text-to-SQL agents, causality-enhanced AI, and ABSA. Feel free to email me with your CV and a short statement of interest.
 
 ## 🔥 News
+- *2026.11*: &nbsp;🎉🎉 RoTA was accepted to the EACL 2027 Main Conference.
 - *2026.07*: &nbsp;[**CDFM**](https://github.com/DMIRLAB-Group/CDFM), a causal discovery foundation model for zero-shot structural inference, is now available. [Paper](https://arxiv.org/abs/2607.11508) · [Model weights](https://huggingface.co/DMIRLAB/CDFM).
 - *2026.04*: &nbsp;🎉🎉 4 papers(2 main and 2 findings) under my supervision have been accepted by ACL 2026.
 - *2025.12*: &nbsp;🎉🎉 We introduce a new benchmark for Indonesian Multimodal Emotion Recognition, accompanying OmniMER.
@@ -54,6 +55,18 @@ I welcome collaboration with motivated students and industry partners on Text-to
 †Corresponding Author, *Equal Contribution
 
 {% include cdfm-feature.html %}
+
+<div class='paper-box' id="rota">
+<div class='paper-box-text' markdown="1">
+
+**RoTA: Role-Preserving Table Alignment for Frozen LLMs**
+
+Zixuan Zeng, Chenjie Qiu, Yuyan Wang, Zijian Li, Ruichu Cai, **Boyan Xu†**
+
+*EACL 2027 (Main Conference)*
+
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ACL 2026(Main)</div><img src='images/2026_ACL_MMERROR.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
