@@ -33,6 +33,7 @@ My research connects natural language, structured data, and causal reasoning:
 I welcome collaboration with motivated students and industry partners on Text-to-SQL agents, causality-enhanced AI, and ABSA. Feel free to email me with your CV and a short statement of interest.
 
 ## 🔥 News
+- *2026.12*: &nbsp;🎉🎉 **CliGen: Layer-Contrastive Intervention for Grammar-Constrained Generation of Large Language Models** was accepted to AAAI 2027.
 - *2026.11*: &nbsp;🎉🎉 RoTA was accepted to the EACL 2027 Main Conference.
 - *2026.07*: &nbsp;[**CDFM**](https://github.com/DMIRLAB-Group/CDFM), a causal discovery foundation model for zero-shot structural inference, is now available. [Paper](https://arxiv.org/abs/2607.11508) · [Model weights](https://huggingface.co/DMIRLAB/CDFM).
 - *2026.04*: &nbsp;🎉🎉 4 papers(2 main and 2 findings) under my supervision have been accepted by ACL 2026.
