@@ -58,13 +58,16 @@ I welcome collaboration with motivated students and industry partners on Text-to
 {% include cdfm-feature.html %}
 
 <div class='paper-box' id="rota">
+<div class='paper-box-image'><div><div class="badge">EACL 2027(Main)</div><a href="/images/2027_EACL_RoTA.webp"><img src="/images/2027_EACL_RoTA.webp" alt="RoTA architecture: cell, row, and column representations become three structural prompts for a frozen LLM" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
-**RoTA: Role-Preserving Table Alignment for Frozen LLMs**
+[RoTA: Role-Preserving Table Alignment for Frozen LLMs](https://arxiv.org/abs/2611.38663)
 
 Zixuan Zeng, Chenjie Qiu, Yuyan Wang, Zijian Li, Ruichu Cai, **Boyan Xu†**
 
 *EACL 2027 (Main Conference)*
+
+[arXiv](https://arxiv.org/abs/2611.38663) · [Code (coming soon)](https://github.com/DMIRLAB-Group/RoTA)
 
 </div>
 </div>
