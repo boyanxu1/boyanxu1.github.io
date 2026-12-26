@@ -16,8 +16,8 @@
     var verified = Date.parse(manualDate + 'T00:00:00Z');
     if (manual && manual.source === 'owner_reported' && /^\d{4}-\d{2}-\d{2}$/.test(manualDate) &&
         Number.isFinite(verified) && new Date(verified).toISOString().slice(0, 10) === manualDate) {
-      updated.textContent = 'Total updated manually ' + manualDate;
-      updated.title = 'Total provided by profile owner. Per-paper counts last fetched ' +
+      updated.textContent = 'Updated ' + manualDate.slice(0, 7);
+      updated.title = 'Per-paper counts last fetched ' +
         (Number.isFinite(fetched) ? data.updated.slice(0, 10) : 'at an unknown time') + '.' +
         (unavailable ? ' Latest automatic refresh unavailable.' : '');
       return;
@@ -27,7 +27,7 @@
       return;
     }
     var stale = unavailable || Date.now() - fetched > 48 * 60 * 60 * 1000;
-    updated.textContent = (stale ? 'Cached · Last updated ' : 'Updated ') + data.updated.slice(0, 10);
+    updated.textContent = (stale ? 'Cached · Last updated ' : 'Updated ') + data.updated.slice(0, 7);
     updated.title = unavailable ? 'Latest refresh unavailable; showing the last successful fetch' : '';
   }
   function render(data) {
